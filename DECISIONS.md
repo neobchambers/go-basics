@@ -16,4 +16,4 @@ Currently, Library stores books in a map, and Go maps do not guarantee insertion
 
 5. What did you find during the checkpoint?
 
-During the checkpoint my groupmates recommended 
+During the checkpoint my groupmates recommended adding more functions and also test every part of my code. I added error handling for duplicate book IDs in the Library exercise. I also checked that the Bank does not accept zero or negative deposits and does not allow withdrawals above the available balance. Finally, I tested the triangle calculation using sides 3, 4 and 5 and checked the employee details. The results came in positive, the program runs correctly.
